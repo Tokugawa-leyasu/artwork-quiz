@@ -1,0 +1,153 @@
+{
+  "version": 1,
+  "required_correct": 3,
+  "artworks": [
+    {
+      "id": "artwork_01",
+      "image": "assets/artwork_01.png",
+      "name": "The School of Athens",
+      "creator": "Raphael",
+      "date": "1509–1511",
+      "answers": {
+        "name": ["The School of Athens"],
+        "creator": ["Raphael", "Raffaello Sanzio", "Raffaello Santi", "Raphael Sanzio"],
+        "date": ["1509–1511"]
+      }
+    },
+    {
+      "id": "artwork_02",
+      "image": "assets/artwork_02.png",
+      "name": "Notre-Dame de Paris",
+      "creator": "Multiple architects and craftsmen",
+      "date": "construction began in 1163",
+      "answers": {
+        "name": ["Notre-Dame de Paris"],
+        "creator": ["Multiple architects and craftsmen"],
+        "date": ["construction began in 1163", "began in 1163", "1163"]
+      }
+    },
+    {
+      "id": "artwork_03",
+      "image": "assets/artwork_03.png",
+      "name": "The Arnolfini Portrait",
+      "creator": "Jan van Eyck",
+      "date": "1434",
+      "answers": {
+        "name": ["The Arnolfini Portrait"],
+        "creator": ["Jan van Eyck"],
+        "date": ["1434"]
+      }
+    },
+    {
+      "id": "artwork_04",
+      "image": "assets/artwork_04.png",
+      "name": "The Hay Wain",
+      "creator": "John Constable",
+      "date": "1821",
+      "answers": {
+        "name": ["The Hay Wain"],
+        "creator": ["John Constable"],
+        "date": ["1821"]
+      }
+    },
+    {
+      "id": "artwork_05",
+      "image": "assets/artwork_05.png",
+      "name": "Wanderer above the Sea of Fog",
+      "creator": "Caspar David Friedrich",
+      "date": "c. 1818",
+      "answers": {
+        "name": ["Wanderer above the Sea of Fog"],
+        "creator": ["Caspar David Friedrich"],
+        "date": ["c. 1818", "1818"]
+      }
+    },
+    {
+      "id": "artwork_06",
+      "image": "assets/artwork_06.png",
+      "name": "Standing Bronze Figure",
+      "creator": "Unknown artist, Sanxingdui culture",
+      "date": "c. 12th–11th century BCE",
+      "answers": {
+        "name": ["Standing Bronze Figure"],
+        "creator": ["Unknown artist, Sanxingdui culture"],
+        "date": ["c. 12th–11th century BCE", "12th–11th century BCE"]
+      }
+    },
+    {
+      "id": "artwork_07",
+      "image": "assets/artwork_07.png",
+      "name": "Mosaic of Emperor Justinian and His Retinue",
+      "creator": "Unknown artists",
+      "date": "c. 547 CE",
+      "answers": {
+        "name": ["Mosaic of Emperor Justinian and His Retinue"],
+        "creator": ["Unknown artists", "Unknown artist"],
+        "date": ["c. 547 CE", "547 CE"]
+      }
+    },
+    {
+      "id": "artwork_08",
+      "image": "assets/artwork_08.png",
+      "name": "Veiled Vestal",
+      "creator": "Raffaele Monti",
+      "date": "1847",
+      "answers": {
+        "name": ["Veiled Vestal"],
+        "creator": ["Raffaele Monti"],
+        "date": ["1847"]
+      }
+    },
+    {
+      "id": "artwork_09",
+      "image": "assets/artwork_09.png",
+      "name": "The Colosseum",
+      "creator": "Commissioned by Vespasian, completed under Titus",
+      "date": "c. 70–80 CE",
+      "answers": {
+        "name": ["The Colosseum"],
+        "creator": [
+          "Commissioned by Vespasian, completed under Titus",
+          "Vespasian and Titus"
+        ],
+        "date": ["c. 70–80 CE", "70–80 CE"]
+      }
+    },
+    {
+      "id": "artwork_10",
+      "image": "assets/artwork_10.png",
+      "name": "The Swing",
+      "creator": "Jean-Honoré Fragonard",
+      "date": "c. 1767",
+      "answers": {
+        "name": ["The Swing"],
+        "creator": ["Jean-Honoré Fragonard"],
+        "date": ["c. 1767", "1767"]
+      }
+    },
+    {
+      "id": "artwork_11",
+      "image": "assets/artwork_11.png",
+      "name": "The Starry Night",
+      "creator": "Vincent van Gogh",
+      "date": "1889",
+      "answers": {
+        "name": ["The Starry Night"],
+        "creator": ["Vincent van Gogh"],
+        "date": ["1889"]
+      }
+    },
+    {
+      "id": "artwork_12",
+      "image": "assets/artwork_12.png",
+      "name": "The Gleaners",
+      "creator": "Jean-François Millet",
+      "date": "1857",
+      "answers": {
+        "name": ["The Gleaners"],
+        "creator": ["Jean-François Millet"],
+        "date": ["1857"]
+      }
+    }
+  ]
+}
